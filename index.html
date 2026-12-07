@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre Linhas - Jornal Digital</title>
+    <link rel="icon" href="imagens/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="manchete-section">
+        <div class="container">
+            <div class="manchete-grid" id="manchete-grid"><p class="vazio">Carregando…</p></div>
+        </div>
+    </section>
+
+    <section class="secao-noticias" id="sec-noticias">
+        <div class="container">
+            <div class="secao-titulo"><h2>Últimas Notícias</h2><div class="linha"></div></div>
+            <div class="noticias-grid" id="noticias-grid"></div>
+        </div>
+    </section>
+
+    <section class="secao-opiniao" id="opiniao" hidden>
+        <div class="container">
+            <div class="secao-titulo"><h2>Opinião &amp; Colunistas</h2><div class="linha"></div></div>
+            <div class="opiniao-grid" id="opiniao-grid"></div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>📬 Receba as principais notícias</h2>
+            <p>Assine nossa newsletter e receba as manchetes do dia diretamente no seu e-mail</p>
+            <form id="form-news">
+                <input type="email" placeholder="Seu melhor e-mail" required>
+                <button type="submit">Assinar</button>
+            </form>
+            <p id="news-msg" role="status"></p>
+        </div>
+    </section>
+    <div id="site-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/util.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
