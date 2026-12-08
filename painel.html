@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu painel | Entre Linhas</title>
+    <link rel="icon" href="imagens/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="painel">
+        <div class="painel-topo">
+            <h1 id="ola">Olá</h1>
+            <button class="btn contorno" id="btn-sair" type="button">Sair</button>
+        </div>
+
+        <section class="painel-bloco">
+            <h2 id="titulo-form">Nova matéria</h2>
+            <form class="form" id="form-materia">
+                <label>Título <input id="titulo" required maxlength="200"></label>
+                <div class="linha-2">
+                    <label>Editoria <select id="categoria"></select></label>
+                    <label>Tempo de leitura (min) <input id="tempo" type="number" min="1" value="5" required></label>
+                </div>
+                <label>Link da imagem de capa (opcional) <input id="imagem" type="url" placeholder="https://..."></label>
+                <label>Resumo <textarea id="resumo" rows="2" maxlength="400"></textarea></label>
+                <label>Texto completo (separe os parágrafos com uma linha em branco)
+                    <textarea id="conteudo" rows="10" required></textarea></label>
+                <label>Situação <select id="status">
+                    <option value="publicado">Publicar agora</option>
+                    <option value="rascunho">Salvar como rascunho</option>
+                </select></label>
+                <p class="msg" id="msg-materia" role="status"></p>
+                <button class="btn" type="submit">Salvar</button>
+                <button class="btn contorno" type="button" id="btn-cancelar" hidden>Cancelar edição</button>
+            </form>
+        </section>
+
+        <section class="painel-bloco">
+            <h2>Minhas matérias</h2>
+            <ul class="lista-materias" id="lista"><li>Carregando…</li></ul>
+        </section>
+
+        <section class="painel-bloco">
+            <h2>Meu perfil (aparece nas matérias)</h2>
+            <form class="form" id="form-perfil">
+                <div class="linha-2">
+                    <label>Nome <input id="perfil-nome" required maxlength="120"></label>
+                    <label>Cargo <input id="perfil-cargo" maxlength="120" placeholder="Ex.: Colunista de Tecnologia"></label>
+                </div>
+                <p class="msg" id="msg-perfil" role="status"></p>
+                <button class="btn secundario" type="submit">Salvar perfil</button>
+            </form>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/util.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/painel.js"></script>
+</body>
+</html>
